@@ -1,0 +1,6 @@
+{
+  "name": "Echorythm",
+  "description": "A COMPLETE modern AI-powered mood-based music recommendation web application that generates fictional playlists and emotional analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
